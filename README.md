@@ -2,7 +2,7 @@
 
 Interactive Leaflet web map of PM2.5 (µg/m³) from the GISTDA "เช็คฝุ่น" report: the 14 highest-ranked provinces and all 50 Bangkok districts.
 
-**Live:** https://geonet-myanmar.github.io/bangkok-thailand-pm25-20261213/
+**Pages URL (after enabling Pages in repository settings):** https://geonet-myanmar.github.io/bangkok-thailand-pm25-20261213/
 
 ## Data
 - PM2.5 values transcribed from the app screenshots (provinces without a reported value are shown grey).
